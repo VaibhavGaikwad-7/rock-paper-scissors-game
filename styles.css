@@ -1,0 +1,128 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+body{
+    padding: 0;
+    margin: 0;
+    background-color: rgb(0, 0, 25);
+    color: white;
+}
+
+h1{
+    font-family: "Sekuya", system-ui;
+    text-align: center;
+}
+
+#main{
+    /* background-color: lightblue; */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 50px 0 0 0;
+    aspect-ratio: 1/0.3;
+}
+
+#playBtn{
+    position: fixed;
+    font-size: 50px;
+    background-color: goldenrod;
+    color: white;
+    font-family: "BBH Hegarty", sans-serif;
+    padding: 10px 20px;
+    border-radius: 20px;
+    border: none;
+    cursor: pointer;
+    transition: all 0.2s ease-in-out;
+}
+#playBtn:hover{
+transform: scale(1.1);
+}
+#playBtn:active{
+transform: scale(1);
+}
+
+#playingArea{
+    /* background-color: lightpink; */
+    display: none;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    width: 50%;
+}
+
+#options{
+    /* background-color: green; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 150px;
+}
+#options p{
+    /* background-color: red; */
+    font-size: 100px;
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.2s ease-in-out;
+}
+#options p:hover{
+    transform: scale(1.1);
+}
+#options p:active{
+    transform: scale(1);
+}
+#options p span{
+    /* background-color: aqua; */
+    font-size: 16px;
+}
+
+#scoreBoard{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 40px 0 0 0;
+    font-size: 20px;
+    font-family: "Poppins", sans-serif;
+}
+
+#round-result{
+    /* background-color: blue; */
+    width: 100%;
+    text-align: center;
+    font-size: 20px;
+    font-family: "Poppins", sans-serif;
+    margin: 30px 0 0 0;
+}
+
+#result-msg{
+    /* background-color: crimson; */
+    width: 100%;
+    text-align: center;
+    font-size: 20px;
+    font-family: "Poppins", sans-serif;
+    margin: 10px 0 0 0;
+}
+
+#reset{
+    display: none;
+    font-size: 20px;
+    background-color: goldenrod;
+    color: white;
+    font-family: "BBH Hegarty", sans-serif;
+    padding: 5px 10px;
+    margin: 30px 0 0 0;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+    transition: all 0.2s ease-in-out;
+}
+#reset:hover{
+transform: scale(1.1);
+}
+#reset:active{
+transform: scale(1);
+}
