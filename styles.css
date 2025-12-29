@@ -113,7 +113,7 @@ transform: scale(1);
     background-color: goldenrod;
     color: white;
     font-family: "BBH Hegarty", sans-serif;
-    padding: 5px 10px;
+    padding: 10px;
     margin: 30px 0 0 0;
     border-radius: 10px;
     border: none;
@@ -125,4 +125,18 @@ transform: scale(1.1);
 }
 #reset:active{
 transform: scale(1);
+}
+
+#resultFlag{
+    /* background-color: red; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: "Oswald", sans-serif;
+    position: fixed;
+    width: 100%;
+}
+#resultFlag p{
+    font-size: 120px;
+    text-shadow: 0 0 10px;
 }
